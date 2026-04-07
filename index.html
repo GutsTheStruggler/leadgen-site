@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeadGen — Génération de Leads B2B de Précision</title>
+
+  <!-- ── Primary SEO ─────────────────────────────────────────────────────── -->
+  <meta name="description" content="LeadGen — Agence de génération de leads B2B ultra-performante. Qualifiez, engagez et convertissez vos prospects avec une précision chirurgicale.">
+  <meta name="keywords" content="lead generation, B2B, prospection, marketing automation, growth, conversion">
+  <meta name="author" content="LeadGen Agency">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://leadgen-site-zeta.vercel.app/">
+
+  <!-- ── Open Graph (Facebook, LinkedIn) ───────────────────────────────────── -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leadgen-site-zeta.vercel.app/">
+  <meta property="og:title" content="LeadGen — Génération de Leads B2B de Précision">
+  <meta property="og:description" content="Transformez votre pipeline commercial. Leads qualifiés, engagement automatisé, conversion maximale.">
+  <meta property="og:image" content="https://leadgen-site-zeta.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="LeadGen">
+
+  <!-- ── Twitter Card ───────────────────────────────────────────────────────── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://leadgen-site-zeta.vercel.app/">
+  <meta name="twitter:title" content="LeadGen — Génération de Leads B2B de Précision">
+  <meta name="twitter:description" content="Transformez votre pipeline commercial. Leads qualifiés, engagement automatisé, conversion maximale.">
+  <meta name="twitter:image" content="https://leadgen-site-zeta.vercel.app/og-image.png">
+
+  <!-- ── Favicon (inline SVG — zero network requests) ──────────────────────── -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236C63FF'/><text y='.9em' font-size='70' x='15' fill='white' font-family='system-ui'>L</text></svg>">
+
+  <!-- ── Theme color (browser chrome on mobile) ────────────────────────────── -->
+  <meta name="theme-color" content="#6C63FF">
+
+  <!-- ── Performance hints ──────────────────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/style.css" />
+
+  <!-- Privacy-friendly analytics by Plausible -->
+  <script async src="https://plausible.io/js/pa-9HJfdQtDNfNkOJJV6_rz4.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+    plausible.init()
+  </script>
+</head>
+<body>
+
+  <!-- Film grain overlay — CSS/SVG only, no JS, pointer-events: none -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-dot"></span>
+        LeadGen
+      </a>
+      <div class="nav-links">
+        <a href="#how-it-works">How it works</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="nav-cta">Get started</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════ -->
+  <section id="hero" style="height: 100vh; position: relative; overflow: hidden;">
+
+    <div id="hero-canvas-container"></div>
+    <div class="hero-vignette"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">AI-Powered Lead Generation</p>
+      <h1 class="hero-headline">
+        We turn attention<br>into pipeline.
+      </h1>
+      <p class="hero-sub">
+        B2B lead generation powered by AI —<br class="br-desktop">
+        first leads delivered in under 48 hours
+      </p>
+      <a href="#how-it-works" class="hero-cta">
+        See how it works
+        <span class="cta-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-label">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SOCIAL PROOF MARQUEE
+  ════════════════════════════════════════ -->
+  <section id="social-proof" class="proof-section">
+    <p class="proof-label">Trusted by fast-growing B2B companies</p>
+
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+
+        <!-- Logo set 1 -->
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 80 22" fill="none">
+            <rect x="0" y="5" width="12" height="12" rx="3"
+              fill="rgba(240,240,255,0.15)"/>
+            <rect x="16" y="0" width="8" height="8" rx="2"
+              fill="rgba(240,240,255,0.1)"/>
+            <rect x="16" y="10" width="8" height="8" rx="2"
+              fill="rgba(240,240,255,0.1)"/>
+            <text x="28" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Nexvia</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 90 22" fill="none">
+            <circle cx="11" cy="11" r="9"
+              stroke="rgba(240,240,255,0.2)" stroke-width="1.5"/>
+            <circle cx="11" cy="11" r="4"
+              fill="rgba(240,240,255,0.15)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Orbitly</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 95 22" fill="none">
+            <polygon points="11,2 20,20 2,20"
+              stroke="rgba(108,99,255,0.4)" stroke-width="1.5"
+              fill="rgba(108,99,255,0.08)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Stackform</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 85 22" fill="none">
+            <rect x="1" y="1" width="20" height="20" rx="10"
+              stroke="rgba(0,212,255,0.3)" stroke-width="1.5"
+              fill="rgba(0,212,255,0.06)"/>
+            <text x="8" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="11" font-weight="700"
+              fill="rgba(0,212,255,0.5)">P</text>
+            <text x="28" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Pulseio</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 100 22" fill="none">
+            <rect x="0" y="8" width="22" height="6" rx="3"
+              fill="rgba(240,240,255,0.12)"/>
+            <rect x="8" y="0" width="6" height="22" rx="3"
+              fill="rgba(240,240,255,0.12)"/>
+            <text x="28" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Crossvault</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 80 22" fill="none">
+            <path d="M2 11 Q11 2 20 11 Q11 20 2 11Z"
+              stroke="rgba(108,99,255,0.35)" stroke-width="1.5"
+              fill="rgba(108,99,255,0.07)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Driftlane</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 88 22" fill="none">
+            <rect x="1" y="4" width="9" height="14" rx="2"
+              fill="rgba(0,212,255,0.15)"/>
+            <rect x="12" y="1" width="9" height="20" rx="2"
+              fill="rgba(0,212,255,0.1)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Luminary</text>
+          </svg>
+        </div>
+
+        <!-- Logo set 2 — exact duplicate for seamless loop -->
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 80 22" fill="none">
+            <rect x="0" y="5" width="12" height="12" rx="3"
+              fill="rgba(240,240,255,0.15)"/>
+            <rect x="16" y="0" width="8" height="8" rx="2"
+              fill="rgba(240,240,255,0.1)"/>
+            <rect x="16" y="10" width="8" height="8" rx="2"
+              fill="rgba(240,240,255,0.1)"/>
+            <text x="28" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Nexvia</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 90 22" fill="none">
+            <circle cx="11" cy="11" r="9"
+              stroke="rgba(240,240,255,0.2)" stroke-width="1.5"/>
+            <circle cx="11" cy="11" r="4"
+              fill="rgba(240,240,255,0.15)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Orbitly</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 95 22" fill="none">
+            <polygon points="11,2 20,20 2,20"
+              stroke="rgba(108,99,255,0.4)" stroke-width="1.5"
+              fill="rgba(108,99,255,0.08)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Stackform</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 85 22" fill="none">
+            <rect x="1" y="1" width="20" height="20" rx="10"
+              stroke="rgba(0,212,255,0.3)" stroke-width="1.5"
+              fill="rgba(0,212,255,0.06)"/>
+            <text x="8" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="11" font-weight="700"
+              fill="rgba(0,212,255,0.5)">P</text>
+            <text x="28" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Pulseio</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 100 22" fill="none">
+            <rect x="0" y="8" width="22" height="6" rx="3"
+              fill="rgba(240,240,255,0.12)"/>
+            <rect x="8" y="0" width="6" height="22" rx="3"
+              fill="rgba(240,240,255,0.12)"/>
+            <text x="28" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Crossvault</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 80 22" fill="none">
+            <path d="M2 11 Q11 2 20 11 Q11 20 2 11Z"
+              stroke="rgba(108,99,255,0.35)" stroke-width="1.5"
+              fill="rgba(108,99,255,0.07)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Driftlane</text>
+          </svg>
+        </div>
+
+        <div class="logo-item">
+          <svg height="22" viewBox="0 0 88 22" fill="none">
+            <rect x="1" y="4" width="9" height="14" rx="2"
+              fill="rgba(0,212,255,0.15)"/>
+            <rect x="12" y="1" width="9" height="20" rx="2"
+              fill="rgba(0,212,255,0.1)"/>
+            <text x="26" y="15" font-family="Space Grotesk, sans-serif"
+              font-size="13" font-weight="600"
+              fill="rgba(240,240,255,0.35)">Luminary</text>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       STATS STRIP
+  ════════════════════════════════════════ -->
+  <section id="stats" class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-item" data-count="500" data-suffix="+">
+        <span class="stat-number">0</span>
+        <span class="stat-label">B2B clients served</span>
+      </div>
+      <div class="stat-item" data-count="2.4" data-suffix="M">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Leads delivered</span>
+      </div>
+      <div class="stat-item" data-count="340" data-suffix="%">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Average ROI</span>
+      </div>
+      <div class="stat-item" data-count="48" data-suffix="h">
+        <span class="stat-number">0</span>
+        <span class="stat-label">Time to first lead</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HOW IT WORKS
+  ════════════════════════════════════════ -->
+  <section id="how-it-works" class="hiw-section">
+    <div class="hiw-container">
+
+      <div class="section-header">
+        <p class="section-eyebrow">The process</p>
+        <h2 class="section-title">Three steps to a full pipeline</h2>
+        <p class="section-sub">No setup fees. No long-term contracts.
+        Just qualified leads landing in your CRM.</p>
+      </div>
+
+      <div class="hiw-steps">
+
+        <div class="hiw-step" data-step="1">
+          <div class="step-number-wrap">
+            <span class="step-number">01</span>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="#6C63FF" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="6"/>
+                <circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Define your ICP</h3>
+            <p class="step-desc">We map your Ideal Customer Profile across
+            industry, company size, tech stack, and buying signals.
+            Precision targeting from day one.</p>
+          </div>
+        </div>
+
+        <div class="hiw-step" data-step="2">
+          <div class="step-number-wrap">
+            <span class="step-number">02</span>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="#6C63FF" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="step-title">AI builds the pipeline</h3>
+            <p class="step-desc">Our AI scrapes, enriches, and scores
+            thousands of accounts daily. Only those matching your criteria
+            enter the outreach sequence.</p>
+          </div>
+        </div>
+
+        <div class="hiw-step" data-step="3">
+          <div class="step-number-wrap">
+            <span class="step-number">03</span>
+            <div class="step-line last"></div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="#00D4FF" stroke-width="1.5">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Leads land in your CRM</h3>
+            <p class="step-desc">Qualified meetings booked directly into
+            your calendar. Native integrations with HubSpot, Salesforce,
+            and Pipedrive. Zero manual work.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES
+  ════════════════════════════════════════ -->
+  <section id="services" class="services-section">
+    <div class="services-container">
+
+      <div class="section-header">
+        <p class="section-eyebrow">What we do</p>
+        <h2 class="section-title">Three engines.<br>One pipeline.</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-index="0">
+          <div class="card-glow"></div>
+          <div class="card-inner">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="#6C63FF" stroke-width="1.5">
+                <path d="M12 2a10 10 0 1 0 10 10"/>
+                <path d="M12 6v6l4 2"/>
+                <path d="M22 2 16 8"/>
+                <path d="M17 2h5v5"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Outbound AI</h3>
+            <p class="service-desc">Hyper-personalized cold outreach at scale.
+            Our AI writes, tests, and optimizes every sequence —
+            you just take the calls.</p>
+            <ul class="service-features">
+              <li>AI-written personalization</li>
+              <li>Multi-channel sequences</li>
+              <li>Auto A/B testing</li>
+            </ul>
+            <div class="service-cta">
+              <span>Learn more</span>
+              <span class="arrow">→</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card featured" data-index="1">
+          <div class="card-glow featured-glow"></div>
+          <div class="card-inner">
+            <div class="featured-badge">Most popular</div>
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="#00D4FF" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.35-4.35"/>
+                <path d="M11 8v6M8 11h6"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Inbound SEO</h3>
+            <p class="service-desc">Content and technical SEO engineered
+            to capture in-market buyers. We own your category
+            before competitors know what happened.</p>
+            <ul class="service-features">
+              <li>Topic cluster strategy</li>
+              <li>Programmatic SEO</li>
+              <li>Conversion optimization</li>
+            </ul>
+            <div class="service-cta">
+              <span>Learn more</span>
+              <span class="arrow">→</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card" data-index="2">
+          <div class="card-glow"></div>
+          <div class="card-inner">
+            <div class="service-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="#6C63FF" stroke-width="1.5">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Paid Acquisition</h3>
+            <p class="service-desc">LinkedIn and Google Ads managed
+            by specialists who live and breathe B2B pipeline.
+            CPL benchmarked against your industry every week.</p>
+            <ul class="service-features">
+              <li>LinkedIn Lead Gen Forms</li>
+              <li>Google demand capture</li>
+              <li>Weekly CPL reporting</li>
+            </ul>
+            <div class="service-cta">
+              <span>Learn more</span>
+              <span class="arrow">→</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ════════════════════════════════════════ -->
+  <section id="testimonials" class="testimonials-section">
+    <div class="testimonials-container">
+
+      <div class="section-header">
+        <p class="section-eyebrow">Client results</p>
+        <h2 class="section-title">The pipeline speaks for itself.</h2>
+      </div>
+
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              "We went from 12 qualified meetings a month to 47
+              in the first 90 days. The AI outbound sequence
+              alone paid for the entire year."
+            </div>
+            <div class="testimonial-metric">+291% meetings booked</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MC</div>
+              <div class="author-info">
+                <span class="author-name">Marc Chevallier</span>
+                <span class="author-title">VP Sales · Nexvia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              "Every other agency promised leads. These people
+              delivered pipeline. Our CRM went from empty to
+              60 active opportunities in under 60 days."
+            </div>
+            <div class="testimonial-metric">60 opps in 60 days</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">SL</div>
+              <div class="author-info">
+                <span class="author-name">Sophie Laurent</span>
+                <span class="author-title">CEO · Stackform</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card featured-testimonial">
+            <div class="testimonial-quote">
+              "340% ROI in 6 months. I was skeptical — we had
+              tried 3 other agencies before. The difference is
+              the ICP precision and the AI personalization at scale."
+            </div>
+            <div class="testimonial-metric">340% ROI · 6 months</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">TR</div>
+              <div class="author-info">
+                <span class="author-name">Thomas Renard</span>
+                <span class="author-title">Head of Growth · Pulseio</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              "The reporting alone is worth it. Every week I know
+              exactly what's working, what's not, and what's
+              being optimized. Full transparency."
+            </div>
+            <div class="testimonial-metric">Full pipeline visibility</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">AL</div>
+              <div class="author-info">
+                <span class="author-name">Amélie Durand</span>
+                <span class="author-title">CMO · Driftlane</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="testimonials-nav">
+        <button class="nav-prev" id="nav-prev" aria-label="Previous">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <div class="nav-dots" id="nav-dots">
+          <span class="nav-dot active"></span>
+          <span class="nav-dot"></span>
+          <span class="nav-dot"></span>
+          <span class="nav-dot"></span>
+        </div>
+        <button class="nav-next" id="nav-next" aria-label="Next">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT CTA
+  ════════════════════════════════════════ -->
+  <section id="contact" class="contact-section">
+    <div class="contact-glow-bg"></div>
+    <div class="contact-container">
+
+      <p class="section-eyebrow">Get started</p>
+      <h2 class="contact-title">Ready to fill your pipeline?</h2>
+      <p class="contact-sub">Join 500+ B2B companies generating
+      qualified leads on autopilot.</p>
+
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-field">
+            <input type="text" id="name" placeholder=" " required autocomplete="off"/>
+            <label for="name">Your name</label>
+            <div class="field-line"></div>
+          </div>
+          <div class="form-field">
+            <input type="email" id="email" placeholder=" " required autocomplete="off"/>
+            <label for="email">Work email</label>
+            <div class="field-line"></div>
+          </div>
+        </div>
+        <div class="form-field full">
+          <input type="text" id="company" placeholder=" " required autocomplete="off"/>
+          <label for="company">Company name</label>
+          <div class="field-line"></div>
+        </div>
+        <button type="submit" class="submit-btn" id="submit-btn">
+          <span class="btn-text">Get my free audit</span>
+          <span class="btn-arrow">→</span>
+          <span class="btn-success" style="display:none">Sent! We'll be in touch within 24h ✓</span>
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       LOADER — two-panel split overlay
+       Removed from DOM by loader.js after exit
+  ════════════════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-panel loader-panel--top"></div>
+    <div class="loader-panel loader-panel--bottom"></div>
+    <div class="loader-content">
+      <div class="loader-title">LEADGEN</div>
+      <div class="loader-counter">0</div>
+      <div class="loader-bar-track">
+        <div class="loader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
